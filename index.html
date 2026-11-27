@@ -1,328 +1,241 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Avaneesh Sirikonda | Portfolio</title>
-  <meta name="description" content="Avaneesh Sirikonda — robotics, CAD, and software projects. Clean dark portfolio with red accent." />
-  <link rel="stylesheet" href="./style.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Avaneesh Sirikonda | Engineering portfolio</title>
+  <meta name="description" content="Avaneesh Sirikonda, IMSA junior interested in mechanical and aerospace engineering. Projects, experience, skills and résumé.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-  <!-- FX layers -->
-  <div class="bg-grid" aria-hidden="true"></div>
-  <div class="bg-glow" aria-hidden="true"></div>
-  <div id="cursorGlow" class="cursor-glow" aria-hidden="true"></div>
+  <a class="skip" href="#main">Skip to content</a>
 
-  <!-- Nav -->
   <header class="nav">
-    <div class="shell nav-inner">
-      <a class="brand" href="#top" aria-label="Go to top">
-        <span class="brand-dot"></span>
-        <span class="brand-text">Avaneesh Sirikonda</span>
-      </a>
-
-      <nav class="nav-links" aria-label="Primary">
-        <a class="navlink" href="#about">About</a>
-        <a class="navlink" href="#skills">Skills</a>
-        <a class="navlink" href="#experience">Experience</a>
-        <a class="navlink" href="#projects">Projects</a>
-        <a class="navlink" href="#resume">Resume</a>
-        <a class="navlink pill" href="#contact">Contact</a>
+    <div class="nav-pill">
+      <a class="wordmark" href="#top">Avaneesh Sirikonda</a>
+      <nav aria-label="Sections">
+        <ul class="nav-links">
+          <li class="nav-wide"><a href="#projects">Projects</a></li>
+          <li class="nav-wide"><a href="#experience">Experience</a></li>
+          <li class="nav-wide"><a href="#skills">Skills</a></li>
+          <li><a href="#resume">Résumé</a></li>
+        </ul>
       </nav>
-
-      <button id="menuBtn" class="menu-btn" aria-label="Open menu" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-
-    <div id="mobileMenu" class="mobile-menu" aria-hidden="true">
-      <a class="mobileLink" href="#about">About</a>
-      <a class="mobileLink" href="#skills">Skills</a>
-      <a class="mobileLink" href="#experience">Experience</a>
-      <a class="mobileLink" href="#projects">Projects</a>
-      <a class="mobileLink" href="#resume">Resume</a>
-      <a class="mobileLink" href="#contact">Contact</a>
+      <a class="btn btn--primary btn--small" href="#contact">Contact</a>
     </div>
   </header>
 
-  <main id="top">
-    <!-- Hero -->
-    <section class="hero shell">
-      <div class="hero-left">
-        <div class="kicker">
-          <span class="chip">Robotics</span>
-          <span class="chip">CAD</span>
-          <span class="chip">Web + ML</span>
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero container" id="top" aria-labelledby="hero-title">
+      <div class="hero-text">
+        <h1 id="hero-title">I build things and test them.</h1>
+        <p class="lead">IMSA junior headed for mechanical and aerospace engineering.</p>
+        <div class="actions">
+          <a class="btn btn--primary" href="#cubesat">See my work</a>
+          <a class="btn" href="assets/Avaneesh_Sirikonda_resume%201.pdf" target="_blank" rel="noopener">Open résumé</a>
         </div>
+      </div>
 
-        <h1 class="reveal">Hi, I’m <span class="accent">Avaneesh</span>.</h1>
-
-        <p class="subtitle reveal" style="transition-delay: 60ms;">
-          I build practical projects across robotics, CAD, and software. I like turning ideas into working prototypes,
-          then improving them through iteration and testing.
-        </p>
-
-        <div class="hero-actions reveal" style="transition-delay: 120ms;">
-          <a class="btn primary" href="#projects">View Projects</a>
-          <a class="btn ghost" href="assets/Avaneesh_Sirikonda_resume.pdf" target="_blank" rel="noopener">Open Resume</a>
+      <div class="sheet hero-sheet">
+        <div class="sheet-head">
+          <h2 class="sheet-title">Work record</h2>
+          <p class="sheet-dates num">2021 to 2026</p>
         </div>
-
-        <div class="social reveal" style="transition-delay: 180ms;">
-          <a class="social-link" href="https://github.com/Avibest" target="_blank" rel="noopener">GitHub</a>
-          <a class="social-link" href="mailto:asirikonda09@gmail.com">Email</a>
-        </div>
-
-        <div class="hero-mini reveal" style="transition-delay: 240ms;">
-          <div class="mini-pill"><span class="dot"></span> Currently building: CAD drone + Micro:bit fitness coach</div>
-        </div>
+        <table class="index">
+          <caption class="visually-hidden">Projects and roles, with status or years</caption>
+          <thead>
+            <tr><th scope="col">Work</th><th scope="col" class="col-role">Area</th><th scope="col" class="num">Status</th></tr>
+          </thead>
+          <tbody>
+            <tr class="is-current"><th scope="row"><a href="#cubesat">6U CubeSat research</a></th><td class="col-role">Aerospace</td><td class="num">Ongoing</td></tr>
+            <tr><th scope="row"><a href="#airfoil">NACA airfoil CFD analysis</a></th><td class="col-role">CFD</td><td class="num">Done</td></tr>
+            <tr><th scope="row"><a href="#bearing">Bearing vibration diagnostics</a></th><td class="col-role">Data</td><td class="num">Done</td></tr>
+            <tr><th scope="row"><a href="#cardio">Wearable cardio monitor</a></th><td class="col-role">Wearables</td><td class="num">2026</td></tr>
+            <tr><th scope="row"><a href="#vex">VEX Robotics Team 1755</a></th><td class="col-role">Robotics</td><td class="num">Since 2021</td></tr>
+            <tr><th scope="row"><a href="#soe">IMSA Society of Engineers</a></th><td class="col-role">Leadership</td><td class="num">Since 2025</td></tr>
+            <tr><th scope="row"><a href="#freelance">Freelance web development</a></th><td class="col-role">Web</td><td class="num">2026</td></tr>
+            <tr><th scope="row"><a href="#fll">FIRST LEGO League</a></th><td class="col-role">Teaching</td><td class="num">2023 to 2024</td></tr>
+          </tbody>
+        </table>
       </div>
     </section>
 
-    <!-- About -->
-    <section id="about" class="section shell">
-      <div class="section-head reveal">
-        <h2>About</h2>
-        <p class="muted">Computer Science + Engineering mindset, built through robotics and real projects.</p>
+    <!-- CASE: CUBESAT -->
+    <section class="section container case" id="cubesat" aria-labelledby="cubesat-title">
+      <div class="case-head">
+        <h2 id="cubesat-title">6U CubeSat research</h2>
+        <p class="case-intro">A student research project with Kall Morris Inc. on in-space assembly. A CubeSat proof of concept is planned. The mission is still being defined.</p>
+        <dl class="facts">
+          <div><dt>Status</dt><dd>Ongoing</dd></div>
+          <div><dt>My role</dt><dd>Student researcher on electronics and mass</dd></div>
+        </dl>
+        <!-- PHOTO SLOT: to add a picture, uncomment and set src.
+        <figure class="shot"><img src="assets/cubesat.jpg" alt="Describe the photo"><figcaption>Caption with one fact.</figcaption></figure>
+        -->
       </div>
 
-      <div class="grid-2">
-        <div class="card reveal">
-          <h3>Overview</h3>
-          <p>
-            I’m a sophomore at the Illinois Mathematics and Science Academy (IMSA) with a strong interest in
-            Computer Science and engineering. I like problems where software and physical systems meet — where
-            you have to design, test, debug, and iterate until the system works reliably.
-          </p>
-          <p>
-            My work spans robotics, CAD, and software development. On the software side, I build interactive web projects
-            and experiment with machine learning. On the engineering side, I design mechanisms, validate designs with testing,
-            and think about real constraints like reliability, efficiency, and usability.
-          </p>
+      <ol class="rows" aria-label="My contribution">
+        <li>
+          <h3>Current sensing</h3>
+          <p>I researched the TI INA901-SP current monitor. I pulled its supply, gain, current, ADC, package, shunt and placement needs from the datasheet for PCB planning.</p>
+        </li>
+        <li>
+          <h3>Costs</h3>
+          <p>I compared costs for the flight-grade part and its evaluation board.</p>
+        </li>
+        <li>
+          <h3>Components and mass</h3>
+          <p>I researched electronics components and documented the mass distribution.</p>
+        </li>
+        <li>
+          <h3>Spin control</h3>
+          <p>I am building a spin control simulation. It is in progress.</p>
+        </li>
+        <li class="row-open">
+          <h3>Still open</h3>
+          <p>Board specs and inrush limits. Bench and flatsat tests are planned.</p>
+        </li>
+      </ol>
+    </section>
 
-          <div class="about-focus">
-            <span class="tag">CS + Engineering</span>
-            <span class="tag">Robotics Systems</span>
-            <span class="tag">Web Development</span>
-            <span class="tag">Machine Learning</span>
-          </div>
+    <!-- PROJECTS -->
+    <section class="section container" id="projects" aria-labelledby="projects-title">
+      <div class="section-head">
+        <h2 id="projects-title">More projects</h2>
+      </div>
+
+      <article class="project" id="airfoil">
+        <div class="project-meta">
+          <h3>NACA airfoil analysis</h3>
+          <p class="status">Completed</p>
+          <p class="tools">Fusion 360, SimScale CFD</p>
         </div>
-
-        <div class="grid-cards">
-          <div class="card mini reveal">
-            <h4>Engineering workflow</h4>
-            <p class="muted">Define → build → test → debug → improve.</p>
-          </div>
-
-          <div class="card mini reveal" style="transition-delay: 40ms;">
-            <h4>Software mindset</h4>
-            <p class="muted">Clean architecture, readable code, and data-driven decisions.</p>
-          </div>
-
-          <div class="card mini reveal" style="transition-delay: 80ms;">
-            <h4>CS + ML interest</h4>
-            <p class="muted">Python-based ML experiments + interactive web experiences.</p>
-          </div>
-
-          <div class="card mini reveal" style="transition-delay: 120ms;">
-            <h4>Team roles</h4>
-            <p class="muted">Leadership + collaboration under deadlines and constraints.</p>
-          </div>
+        <div class="project-body">
+          <p>I modeled the NACA 0012 and NACA 4412 airfoils in Fusion 360 and ran CFD on them in SimScale. Then I compared lift and drag coefficients for the symmetric and cambered shapes.</p>
+          <!-- PHOTO SLOT: <figure class="shot"><img src="assets/airfoil.jpg" alt="Describe the image"><figcaption>Caption.</figcaption></figure> -->
         </div>
+      </article>
+
+      <article class="project" id="bearing">
+        <div class="project-meta">
+          <h3>Bearing diagnostics</h3>
+          <p class="status">Completed</p>
+          <p class="tools">Python, machine learning, Streamlit</p>
+        </div>
+        <div class="project-body">
+          <p>I analyzed NASA IMS bearing vibration data in Python to spot early wear. I used RMS, kurtosis and crest factor as features and applied machine learning for condition monitoring. The interface runs in Streamlit.</p>
+          <!-- PHOTO SLOT: <figure class="shot"><img src="assets/bearing.png" alt="Describe the image"><figcaption>Caption.</figcaption></figure> -->
+        </div>
+      </article>
+
+      <article class="project" id="cardio">
+        <div class="project-meta">
+          <h3>Wearable cardio monitor</h3>
+          <p class="status">Prototype, 2026</p>
+          <p class="tools">BBC micro:bit, accelerometer</p>
+        </div>
+        <div class="project-body">
+          <p>I built a micro:bit accelerometer prototype that sorts motion into three cardio intensity zones from labeled sensor data. I compared wrist and ankle placement for reliability and comfort.</p>
+          <!-- PHOTO SLOT: <figure class="shot"><img src="assets/bit.png" alt="Describe the image"><figcaption>Caption.</figcaption></figure> -->
+        </div>
+      </article>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section well" id="experience" aria-labelledby="experience-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="experience-title">Experience and leadership</h2>
+        </div>
+        <ul class="ledger">
+          <li id="vex">
+            <div class="ledger-name"><h3>VEX Robotics Team 1755</h3><p class="role">Builder and driver</p></div>
+            <p class="ledger-text">I have done VEX since seventh grade. I build and test mechanisms, find weak spots and fix them. At competitions I help with match strategy and mechanical adjustments.</p>
+            <p class="ledger-years num">Since 2021</p>
+          </li>
+          <li id="soe">
+            <div class="ledger-name"><h3>IMSA Society of Engineers</h3><p class="role">Vice president</p></div>
+            <p class="ledger-text">I teach members how the engineering process works.</p>
+            <p class="ledger-years num">Since 2025</p>
+          </li>
+          <li id="freelance">
+            <div class="ledger-name"><h3>Freelance web development</h3><p class="role">Paid work</p></div>
+            <p class="ledger-text">I built websites for local businesses. The work ran through the summer and ended in September.</p>
+            <p class="ledger-years num">2026</p>
+          </li>
+          <li id="fll">
+            <div class="ledger-name"><h3>FIRST LEGO League</h3><p class="role">Mentor and tutor</p></div>
+            <p class="ledger-text">I guided students through engineering design, programming and problem solving.</p>
+            <p class="ledger-years num">2023 to 2024</p>
+          </li>
+        </ul>
       </div>
     </section>
 
-    <!-- Skills -->
-    <section id="skills" class="section shell">
-      <div class="section-head reveal">
-        <h2>Skills</h2>
-        <p class="muted">Tools I use often.</p>
+    <!-- ABOUT -->
+    <section class="section container about" id="about" aria-labelledby="about-title">
+      <div class="about-text">
+        <h2 id="about-title">About me</h2>
+        <p class="lead">I’m an IMSA junior interested in mechanical and aerospace engineering. I enjoy building physical systems, figuring out how they work, and improving them through testing.</p>
+        <p>I am looking for engineering internships and research work for summer 2027. Outside class I play tennis and serve as vice president of IMSA Table Tennis.</p>
+        <!-- PHOTO SLOT: <figure class="shot"><img src="assets/me.jpg" alt="Avaneesh at ..."><figcaption>Caption.</figcaption></figure> -->
       </div>
+      <dl class="facts facts--table">
+        <div><dt>School</dt><dd>Illinois Mathematics and Science Academy</dd></div>
+        <div><dt>Graduating</dt><dd class="num">May 2028</dd></div>
+        <div><dt>GPA</dt><dd class="num">3.94 / 4.0</dd></div>
+        <div><dt>Interests</dt><dd>Airfoil and UAV aerodynamics, CFD, robot mechanisms, structural reliability, vibration monitoring</dd></div>
+      </dl>
+    </section>
 
-      <div class="skills">
-        <div class="skill-card reveal">
-          <div class="skill-title">Languages</div>
-          <div class="skill-tags">
-            <span class="tag">JavaScript</span>
-            <span class="tag">HTML</span>
-            <span class="tag">CSS</span>
-            <span class="tag">Python</span>
-          </div>
+    <!-- SKILLS -->
+    <section class="section container" id="skills" aria-labelledby="skills-title">
+      <div class="section-head">
+        <h2 id="skills-title">Skills</h2>
+      </div>
+      <table class="skills">
+        <caption class="visually-hidden">Skills grouped by area</caption>
+        <thead><tr><th scope="col">Area</th><th scope="col">Tools and methods</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">CAD and simulation</th><td>Fusion 360, Onshape, SimScale CFD</td></tr>
+          <tr><th scope="row">Hands-on</th><td>Mechanical prototyping, structural testing, robot building and troubleshooting</td></tr>
+          <tr><th scope="row">Data and code</th><td>Python for engineering data analysis, machine learning, time-series features, data visualization, Streamlit, Git and GitHub</td></tr>
+          <tr><th scope="row">Web</th><td>JavaScript, HTML and CSS</td></tr>
+          <tr><th scope="row">Office</th><td>Microsoft Excel, Word and PowerPoint</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- RESUME + CONTACT -->
+    <section class="section band-ink" id="resume" aria-labelledby="resume-title">
+      <div class="container resume-grid">
+        <div class="resume-preview">
+          <iframe src="assets/Avaneesh_Sirikonda_resume%201.pdf#view=FitH" title="Résumé preview, PDF" loading="lazy"></iframe>
         </div>
-
-        <div class="skill-card reveal" style="transition-delay: 40ms;">
-          <div class="skill-title">Web</div>
-          <div class="skill-tags">
-            <span class="tag">React.js</span>
-            <span class="tag">Bootstrap</span>
-            <span class="tag">p5.js</span>
+        <div class="resume-side" id="contact">
+          <h2 id="resume-title">Résumé and contact</h2>
+          <p class="band-lead">One page with my education, projects, experience and skills. Email is the best way to reach me.</p>
+          <div class="actions">
+            <a class="btn btn--primary" href="assets/Avaneesh_Sirikonda_resume%201.pdf" download="Avaneesh_Sirikonda_Resume.pdf">Download résumé</a>
+            <a class="btn btn--on-ink" href="assets/Avaneesh_Sirikonda_resume%201.pdf" target="_blank" rel="noopener">Open in new tab</a>
           </div>
-        </div>
-
-        <div class="skill-card reveal" style="transition-delay: 80ms;">
-          <div class="skill-title">ML</div>
-          <div class="skill-tags">
-            <span class="tag">Teachable Machine</span>
-            <span class="tag">ml5.js</span>
-          </div>
-        </div>
-
-        <div class="skill-card reveal" style="transition-delay: 120ms;">
-          <div class="skill-title">CAD + Robotics</div>
-          <div class="skill-tags">
-            <span class="tag">Fusion 360</span>
-            <span class="tag">Onshape</span>
-            <span class="tag">VEX / FLL</span>
-          </div>
-        </div>
-
-        <div class="skill-card reveal" style="transition-delay: 160ms;">
-          <div class="skill-title">Workflow</div>
-          <div class="skill-tags">
-            <span class="tag">Git/GitHub</span>
-            <span class="tag">Iteration</span>
-            <span class="tag">Prototyping</span>
-          </div>
+          <dl class="contact">
+            <div><dt>Email</dt><dd><a href="mailto:asirikonda09@gmail.com">asirikonda09@gmail.com</a></dd></div>
+            <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/avaneesh-sirikonda/" target="_blank" rel="noopener">avaneesh-sirikonda</a></dd></div>
+            <div><dt>GitHub</dt><dd><a href="https://github.com/Avibest" target="_blank" rel="noopener">Avibest</a></dd></div>
+            <div><dt>Based in</dt><dd>Aurora, Illinois</dd></div>
+          </dl>
         </div>
       </div>
     </section>
-
-    <!-- Experience -->
-    <section id="experience" class="section shell">
-      <div class="section-head reveal">
-        <h2>Experience</h2>
-        <p class="muted">Hands-on robotics, leadership, and mentoring.</p>
-      </div>
-
-      <div class="timeline">
-        <article class="card timeline-item reveal">
-          <div class="timeline-top">
-            <h3>VEX Robotics</h3>
-            <span class="meta">Builder / Driver · Captain</span>
-          </div>
-          <p class="muted small">Team of 6 students · 5 years · Full school year · Met 2×/week</p>
-          <ul class="bullets">
-            <li>Built and iterated on robot mechanisms (drivetrain, intake, structural components) through extensive testing and refinement.</li>
-            <li>Led a 6-person team by organizing build tasks, setting timelines, and coordinating responsibilities throughout the season.</li>
-            <li>Identified mechanical issues during build sessions and improved reliability before competitions.</li>
-            <li>Drove in matches and contributed to strategy decisions using testing results and match observations.</li>
-          </ul>
-        </article>
-
-        <article class="card timeline-item reveal" style="transition-delay: 60ms;">
-          <div class="timeline-top">
-            <h3>FIRST LEGO League (FLL)</h3>
-            <span class="meta">Programmer / Builder · Innovation Project Leader</span>
-          </div>
-          <p class="muted small">Team of 8 students · 2 years · 5-month season · Met 4×/week</p>
-          <ul class="bullets">
-            <li>Programmed autonomous robot behaviors in Python, testing and refining logic to improve consistency and performance.</li>
-            <li>Rapidly iterated on both hardware and software under competition deadlines.</li>
-            <li>Led the innovation project from concept to demo, coordinating research, design, and presentation.</li>
-            <li>Integrated hardware and software into a stable robot for competition and judging.</li>
-          </ul>
-        </article>
-
-        <article class="card timeline-item reveal" style="transition-delay: 120ms;">
-          <div class="timeline-top">
-            <h3>Robotics Mentoring</h3>
-            <span class="meta">Mentor</span>
-          </div>
-          <p class="muted small">20+ students · 4 sessions</p>
-          <ul class="bullets">
-            <li>Mentored 20+ students across four sessions, teaching building fundamentals and basic programming concepts.</li>
-            <li>Helped troubleshoot mechanical and coding issues during practice, improving student confidence and robot reliability.</li>
-            <li>Guided teams through competition rules, design tradeoffs, and iterative problem-solving.</li>
-          </ul>
-        </article>
-      </div>
-    </section>
-
-    <!-- Projects -->
-    <section id="projects" class="section shell">
-      <div class="section-head reveal">
-        <h2>Projects</h2>
-        <p class="muted">Click a project to view details.</p>
-      </div>
-
-      <div class="filters reveal">
-        <button class="filter-btn active" data-filter="all">All</button>
-        <button class="filter-btn" data-filter="cad">CAD</button>
-        <button class="filter-btn" data-filter="hardware">Hardware</button>
-        <button class="filter-btn" data-filter="web">Web</button>
-        <button class="filter-btn" data-filter="ml">ML</button>
-      </div>
-
-      <div id="projectsGrid" class="projects-grid"></div>
-    </section>
-
-    <!-- Resume -->
-    <section id="resume" class="section shell">
-      <div class="section-head reveal">
-        <h2>Resume</h2>
-        <p class="muted">Embedded PDF + download link.</p>
-      </div>
-
-      <div class="card resume-card reveal">
-        <div class="resume-actions">
-          <a class="btn primary" href="./assets/Avaneesh_Sirikonda_resume.pdf" download>Download Resume</a>
-          <a class="btn ghost" href="./assets/Avaneesh_Sirikonda_resume.pdf" target="_blank" rel="noopener">Open in New Tab</a>
-        </div>
-
-        <div class="resume-embed">
-          <iframe title="Resume PDF" src="./assets/Avaneesh_Sirikonda_resume.pdf" loading="lazy"></iframe>
-        </div>
-
-        <p class="muted tiny">If the PDF does not show on mobile, use the download button.</p>
-      </div>
-    </section>
-
-    <!-- Contact -->
-    <section id="contact" class="section shell">
-      <div class="section-head reveal">
-        <h2>Contact</h2>
-        <p class="muted">Best way to reach me is email.</p>
-      </div>
-
-      <div class="grid-2">
-        <div class="card reveal">
-          <h3>Let’s connect</h3>
-          <p class="muted">If you want to talk about a project, robotics, or collaborating on something, send a message.</p>
-
-          <div class="contact-list">
-            <div class="contact-row">
-              <span class="label">Email</span>
-              <a class="value" href="mailto:asirikonda09@gmail.com">asirikonda09@gmail.com</a>
-            </div>
-            <div class="contact-row">
-              <span class="label">GitHub</span>
-              <a class="value" href="https://github.com/Avibest" target="_blank" rel="noopener">github.com/Avibest</a>
-            </div>
-          </div>
-
-          <div class="hero-actions">
-            <a class="btn primary" href="mailto:asirikonda09@gmail.com?subject=Portfolio%20Contact">Email Me</a>
-            <a class="btn ghost" href="https://github.com/Avibest" target="_blank" rel="noopener">View GitHub</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <footer class="footer shell">
-      <div class="footer-inner">
-        <div class="muted tiny">© <span id="year"></span> Avaneesh Sirikonda</div>
-        <div class="footer-links">
-          <a href="#top">Top</a>
-          <a href="#projects">Projects</a>
-          <a href="./assets/Avaneesh_Sirikonda_resume.pdf" target="_blank" rel="noopener">Resume</a>
-        </div>
-      </div>
-    </footer>
   </main>
 
-  <div id="modalRoot" class="modal-root" aria-hidden="true"></div>
-
-  <script type="module" src="./main.js"></script>
+  <footer class="footer container">
+    <p>Avaneesh Sirikonda, Aurora, Illinois. Last updated November 2026. <a href="#top">Back to top</a></p>
+  </footer>
 </body>
 </html>
-
